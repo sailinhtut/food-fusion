@@ -1,0 +1,21 @@
+{
+	"name": "foodfusion",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"build": "esbuild views/js/app.js --bundle --outfile=public/assets/js/app.js --format=iife --minify && esbuild views/css/app.css --outfile=public/assets/css/app.css --bundle --minify"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"alpinejs": "^3.15.0",
+		"axios": "^1.11.0",
+		"dayjs": "^1.11.19",
+		"quill": "^2.0.3"
+	},
+	"devDependencies": {
+		"esbuild": "^0.27.1"
+	}
+}
