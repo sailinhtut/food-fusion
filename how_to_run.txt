@@ -1,0 +1,42 @@
+How to run Food Fusion
+1. Create 'foodfusion' database in phpMyAdmin of XAMP
+
+2. Copy all sql command inside \database\migrations\base_schema.sql and 
+run in 'foodfusion' sql in phpMyAdmin. Don't forget to choose 'foodfusion' database.
+
+3. Suppose you place /foodfusion project in xamp installation directory like this. (C:/xamp/htdocs/foodfusion). If not placed like this, you need to move 
+this project into that directory location.
+
+4. Goto configs.php and update $xamp_project_folder_name that value must be same with Step 3 project folder name ('foodfusion'). 
+
+5. Update your database user information. By default, 'root' user is provided.
+
+6. Now open a browser and visit to 'localhost/foodfusion'. You will see the site.
+
+7. To add dummy data automatically, visit 'localhost/foodfusion/debug' and click Populate button. It will response success message for created data.
+
+8. Then goto recipe collection page and you will see populated test data.
+
+
+How to Create Admin Account 
+1. Create an account in /register page normally. 
+2. Goto phpMyAdmin and goto user table. 
+3. Find your registered account in Step 1 and update role column to 'admin'.
+4. Log In again or Refresh current logged in session. 
+5. You will see 'Admin Panel' in header menu.
+
+How to Update Website Primary Color and CSS Values
+1. Goto \views\css\app.css and update '--color-primary' value in both 
+light and dark theme.
+2. Create command line and navigate to current project directory. E.g.
+C:/xamp/htocs/foodfusion.
+3. Run 'npm run build'. 
+4. Refresh your browser with Ctrl+R for force refresh to see updated 
+themes.
+
+Notices
+1. All changes inside \views\css\app.css and \views\js\app.js need to 
+build by running 'npm run build' to actually see updates. Because inside 
+/views/layouts/app_layout.php, the built app.css and app.js are imported
+fixed.
+2. Don't forget to change $is_production = true when deploy.
