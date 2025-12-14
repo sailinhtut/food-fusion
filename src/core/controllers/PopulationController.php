@@ -210,7 +210,7 @@ class PopulationController
                 'content' => $c[2],
                 'tags' => $c[3],
                 'image' => $resources['culinary_resources'][$i],
-                'file' => '',
+                'file' => $resources['culinary_resources'][$i],
                 'read_time' => '10 minutes',
             ]))->save();
         }
@@ -233,7 +233,7 @@ class PopulationController
                 'content' => $e[2],
                 'tags' => $e[3],
                 'image' => $resources['education_resources'][$i],
-                'file' => '',
+                'file' => $resources['education_resources'][$i],
                 'read_time' => '12 minutes',
             ]))->save();
         }

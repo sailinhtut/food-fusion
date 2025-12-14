@@ -9,13 +9,16 @@ this project into that directory location.
 
 4. Goto configs.php and update $xamp_project_folder_name that value must be same with Step 3 project folder name ('foodfusion'). 
 
-5. Update your database user information. By default, 'root' user is provided.
+5. Goto .htaccess in root project directory and update RewriteBase /foodfusion
+to RewriteBase /your_xamp_project_folder_name in Step 3
 
-6. Now open a browser and visit to 'localhost/foodfusion'. You will see the site.
+6. Update your database information. By default, 'root' user is provided.
 
-7. To add dummy data automatically, visit 'localhost/foodfusion/debug' and click Populate button. It will response success message for created data.
+7. Now open a browser and visit to 'localhost/foodfusion'. You will see the site.
 
-8. Then goto recipe collection page and you will see populated test data.
+8. To add dummy data automatically, visit 'localhost/foodfusion/debug' and click Populate button. It will response success message for created data. Click for one time.
+
+9. Then goto recipe collection page and you will see populated test data.
 
 
 How to Create Admin Account 
